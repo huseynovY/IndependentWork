@@ -1,0 +1,46 @@
+[
+    {
+        "id": 1,
+        "name": "Yashar Huseynov",
+        "scores": [
+            100.0,
+            100.0,
+            100.0
+        ],
+        "average": 100.0,
+        "grade": "A"
+    },
+    {
+        "id": 2,
+        "name": "Ramir Qasimov",
+        "scores": [
+            99.0,
+            99.0,
+            100.0
+        ],
+        "average": 99.33333333333333,
+        "grade": "A"
+    },
+    {
+        "id": 3,
+        "name": "Ferid Huseynov",
+        "scores": [
+            98.0,
+            99.0,
+            100.0
+        ],
+        "average": 99.0,
+        "grade": "A"
+    },
+    {
+        "id": 4,
+        "name": "Ali Mamedov",
+        "scores": [
+            51.0,
+            51.0,
+            51.0
+        ],
+        "average": 51.0,
+        "grade": "F"
+    }
+]
