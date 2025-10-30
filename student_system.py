@@ -40,7 +40,6 @@ def show_student(student):
           f"Orta bal: {student['average']:.2f} | Qiymət: {student['grade']}")
 
 
-# ==== Əsas funksiyalar ====
 def add_student():
     print("\n--- Yeni tələbə əlavə et ---")
     name = input("Tələbənin ad və soyadını daxil et: ").strip()
